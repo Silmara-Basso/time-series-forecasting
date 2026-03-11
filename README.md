@@ -29,5 +29,5 @@ pip install -r requirements.txt'''
 
 https://poloclub.github.io/transformer-explainer/
 
-![Transformer Explainer](/images/transformer%20explainer.png)
+![Transformer Explainer](/images/TransformerExplainer.png)
 
